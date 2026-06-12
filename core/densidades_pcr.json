@@ -1,0 +1,35 @@
+{
+  "titulo": "FLEXIBLE PCR (PA-PE) ES-MN-EM-EX-106",
+  "datos": [
+    {
+      "ESTRUCTURA": "FLEXIBLE 9 CAPAS (PA ATRAPADO) PCR LAMINAR",
+      "COLOR": "BLANCO",
+      "CALIBRE [µm]": 90,
+      "Densidad [g/cm3]": 0.995
+    },
+    {
+      "ESTRUCTURA": "FLEXIBLE 9 CAPAS (PA ATRAPADO) PCR LAMINAR",
+      "COLOR": "BLANCO",
+      "CALIBRE [µm]": 110,
+      "Densidad [g/cm3]": 1.000
+    },
+    {
+      "ESTRUCTURA": "FLEXIBLE 9 CAPAS (PA ATRAPADO) PCR LAMINAR",
+      "COLOR": "BLANCO",
+      "CALIBRE [µm]": 130,
+      "Densidad [g/cm3]": 0.999
+    },
+    {
+      "ESTRUCTURA": "FLEXIBLE 9 CAPAS (PA ATRAPADO) PCR LAMINAR",
+      "COLOR": "BLANCO",
+      "CALIBRE [µm]": 150,
+      "Densidad [g/cm3]": 0.999
+    },
+    {
+      "ESTRUCTURA": "FLEXIBLE 9 CAPAS (PA ATRAPADO) PCR LAMINAR",
+      "COLOR": "BLANCO",
+      "CALIBRE [µm]": 180,
+      "Densidad [g/cm3]": 0.999
+    }
+  ]
+}
